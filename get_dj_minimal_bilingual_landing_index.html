@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GET DJ – האירוע שלך. הסטייל שלך. הדיג׳יי שלך. תוך 24 שעות.</title>
+  <meta name="description" content="GET DJ – קבלו 3 דיג׳ייז מותאמים לאירוע שלכם תוך 24 שעות, עם וידאו ומחיר שקוף. שירות אישי בוואטסאפ. עברית ואנגלית." />
+  <meta name="theme-color" content="#0EA5E9" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="GET DJ – Your Event. Your Style. Your DJ. In 24h." />
+  <meta property="og:description" content="Get 3 tailored DJ options within 24h. Transparent pricing. WhatsApp support. Hebrew + English." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://dummyimage.com/1200x630/0ea5e9/ffffff&text=GET+DJ" />
+  <meta property="og:locale" content="he_IL" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230EA5E9'/><text x='50' y='58' font-size='54' text-anchor='middle' fill='white' font-family='Arial, Helvetica, sans-serif'>DJ</text></svg>">
+  <style>
+    :root{--brand:#0ea5e9;--brand-dark:#0284c7;--text:#0f172a;--muted:#64748b;--bg:#ffffff;--card:#f8fafc;--success:#16a34a;}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,'Noto Sans','Apple Color Emoji','Segoe UI Emoji';color:var(--text);background:var(--bg)}
+    .container{max-width:1040px;margin:0 auto;padding:24px}
+    .nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}
+    .logo{display:flex;gap:10px;align-items:center;font-weight:800;letter-spacing:.5px}
+    .logo-mark{width:36px;height:36px;border-radius:10px;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:900}
+    .lang-switch{display:flex;gap:8px}
+    .lang-btn{background:transparent;border:1px solid var(--card);padding:8px 12px;border-radius:10px;cursor:pointer;color:var(--muted)}
+    .lang-btn.active{border-color:var(--brand);color:var(--brand)}
+    .hero{display:grid;gap:16px;margin:40px 0}
+    .title{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:0}
+    .subtitle{font-size:clamp(16px,2.4vw,20px);color:var(--muted);margin:0}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+    .btn{background:var(--brand);color:#fff;border:none;border-radius:12px;padding:14px 18px;font-weight:700;cursor:pointer}
+    .btn:hover{background:var(--brand-dark)}
+    .ghost{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+    .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+    .card{background:var(--card);border-radius:16px;padding:20px}
+    .ksp{display:grid;gap:10px}
+    .ksp-item{display:flex;gap:10px;align-items:flex-start}
+    .ksp-ico{width:26px;height:26px;border-radius:8px;background:#e0f2fe;color:#0369a1;display:grid;place-items:center;font-size:16px}
+    form{display:grid;gap:12px}
+    label{font-weight:600;font-size:14px}
+    input,select{width:100%;padding:12px 14px;border:1px solid #e2e8f0;border-radius:12px;background:#fff;font-size:16px}
+    .hint{color:var(--muted);font-size:13px}
+    .success{display:none;margin-top:6px;color:#065f46;background:#ecfdf5;border:1px solid #bbf7d0;padding:10px 12px;border-radius:10px;font-weight:600}
+    .error{display:none;margin-top:6px;color:#7f1d1d;background:#fef2f2;border:1px solid #fecaca;padding:10px 12px;border-radius:10px;font-weight:600}
+    .how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+    @media (max-width:700px){.how{grid-template-columns:1fr}}
+    .how .step{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:16px}
+    .mute{color:var(--muted)}
+    footer{margin:36px 0;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .rtl{direction:rtl}
+    .ltr{direction:ltr}
+  </style>
+  <script>
+    const t = {
+      he: {
+        dir:'rtl',
+        langLabel:'עברית',
+        heroTitle:'GET DJ – האירוע שלך. הסטייל שלך. הדיג׳יי שלך. תוך 24 שעות.',
+        heroSub:'חוסכים לכם את החיפושים. 3 דיג׳ייז מותאמים עם וידאו ומחיר שקוף – עד מחר.',
+        cta:'מצא לי דיג׳יי עכשיו',
+        ctaGhost:'דברו איתנו בוואטסאפ',
+        formTitle:'ספרו לנו על האירוע שלכם',
+        name:'שם מלא', phone:'טלפון / וואטסאפ', event:'סוג האירוע', date:'תאריך האירוע', loc:'מיקום', submit:'קבלו 3 הצעות מותאמות',
+        eventOptions:['חתונה','מסיבת אירוסין','בר/בת מצווה','מסיבת רווקים/רווקות','אירוע חברה','מסיבת יום הולדת','מועדון/פסטיבל','אחר'],
+        hint:'אין התחייבות. חוזרים אליכם עד 24 שעות. אפשר תמיד לענות בהודעת וואטסאפ.',
+        k1:'3 הצעות מותאמות אישית תוך 24 שעות', k2:'מחיר שקוף מראש – בלי אותיות קטנות', k3:'שירות אישי ותמיכה בוואטסאפ', k4:'דיג׳ייז מקומיים ובינלאומיים לכל סגנון',
+        how:'איך זה עובד', s1:'משאירים פרטי אירוע קצר', s2:'מקבלים 3 דיג׳ייז עם וידאו ומחיר שקוף', s3:'בוחרים וסוגרים אונליין – שומרים תאריך',
+        success:'קיבלנו! נחזור אליך עם 3 דיג׳ייז מותאמים עד 24 שעות ✅',
+        error:'משהו השתבש. נסו שוב או שלחו לנו וואטסאפ.'
+      },
+      en: {
+        dir:'ltr',
+        langLabel:'English',
+        heroTitle:'GET DJ – Your Event. Your Style. Your DJ. In 24h.',
+        heroSub:'No endless searching. 3 tailored DJs with video & transparent pricing – by tomorrow.',
+        cta:'Find My DJ Now',
+        ctaGhost:'Chat on WhatsApp',
+        formTitle:'Tell us about your event',
+        name:'Full name', phone:'Phone / WhatsApp', event:'Event type', date:'Event date', loc:'Location', submit:'Get My 3 DJs',
+        eventOptions:['Wedding','Engagement Party','Bar/Bat Mitzvah','Bachelor/Bachelorette','Corporate Event','Birthday Party','Club/Festival','Other'],
+        hint:'No commitment. We respond within 24h. WhatsApp-friendly.',
+        k1:'3 tailored options within 24 hours', k2:'Transparent pricing – no hidden fees', k3:'Real-time WhatsApp support', k4:'Local & international DJs for every style',
+        how:'How it works', s1:'Share quick event details', s2:'Get 3 DJs with video & pricing', s3:'Choose & book online – secure the date',
+        success:'Got it! We will send 3 tailored DJ options within 24h ✅',
+        error:'Something went wrong. Please try again or WhatsApp us.'
+      }
+    }
+
+    const prefer = (navigator.language||'he').toLowerCase().startsWith('he') ? 'he' : 'en';
+    let lang = prefer;
+
+    function setLang(l){
+      lang = l;
+      const strings = t[l];
+      document.documentElement.lang = l;
+      document.documentElement.dir = strings.dir;
+      document.title = strings.heroTitle;
+      // text nodes
+      text('title', 'h1');
+      text('subtitle', '#subtitle');
+      text('cta', '#cta');
+      text('ctaGhost', '#cta-ghost');
+      text('formTitle', '#form-title');
+      text('name', 'label[for=name]');
+      text('phone', 'label[for=phone]');
+      text('event', 'label[for=event]');
+      text('date', 'label[for=date]');
+      text('loc', 'label[for=loc]');
+      text('submit', '#submit');
+      text('hint', '#hint');
+      text('k1', '#k1');
+      text('k2', '#k2');
+      text('k3', '#k3');
+      text('k4', '#k4');
+      text('how', '#howTitle');
+      text('s1', '#s1');
+      text('s2', '#s2');
+      text('s3', '#s3');
+      // options
+      const sel = document.getElementById('event');
+      sel.innerHTML = '';
+      t[l].eventOptions.forEach(o=>{
+        const opt = document.createElement('option');
+        opt.value = o; opt.textContent = o; sel.appendChild(opt);
+      })
+      // switch active
+      document.querySelectorAll('.lang-btn').forEach(btn=>btn.classList.remove('active'));
+      document.getElementById('btn-'+l).classList.add('active');
+    }
+    function text(key, sel){
+      const el = document.querySelector(sel);
+      if(el){ el.textContent = t[lang][key]; }
+    }
+
+    async function submitLead(e){
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(e.target));
+      data.lang = lang;
+      const success = document.getElementById('success');
+      const error = document.getElementById('error');
+      success.style.display='none';
+      error.style.display='none';
+
+      // Replace with your endpoint: Formspree / Apps Script / Make.com webhook
+      const ENDPOINT = 'https://formspree.io/f/your-id-here'; // TODO: replace
+
+      try{
+        const res = await fetch(ENDPOINT, {
+          method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(data)
+        });
+        if(res.ok){
+          success.style.display='block';
+          e.target.reset();
+        }else{
+          error.style.display='block';
+        }
+      }catch(err){
+        error.style.display='block';
+      }
+    }
+
+    function openWhatsApp(){
+      const phone = document.getElementById('phone').value || '';
+      const base = 'https://wa.me/';
+      const biz = '972501234567'; // TODO: replace with your WhatsApp number (no +)
+      const msg = encodeURIComponent(lang==='he'?
+        'היי, אני צריך דיג׳יי לאירוע. אשמח לעזרה בבחירה.':
+        'Hi! I need a DJ for my event. Please help me choose.');
+      window.open(`${base}${biz}?text=${msg}%0A${encodeURIComponent('Phone: '+phone)}`, '_blank');
+    }
+
+    document.addEventListener('DOMContentLoaded', ()=>{
+      setLang(lang);
+      document.getElementById('lead-form').addEventListener('submit', submitLead);
+      document.getElementById('cta').addEventListener('click', ()=>{
+        document.getElementById('name').focus();
+      });
+      document.getElementById('cta-ghost').addEventListener('click', openWhatsApp);
+      document.getElementById('btn-he').addEventListener('click', ()=>setLang('he'));
+      document.getElementById('btn-en').addEventListener('click', ()=>setLang('en'));
+    });
+  </script>
+  <!-- Schema.org (optional) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "GET DJ",
+    "areaServed": ["Israel","Worldwide"],
+    "serviceType": "DJ matching service",
+    "url": "https://getdj.example",
+    "availableLanguage": ["he","en"],
+    "sameAs": ["https://instagram.com/yourhandle"],
+    "description": "Get 3 tailored DJ options within 24h with transparent pricing and WhatsApp support.",
+    "telephone": "+972-50-123-4567"
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav" aria-label="Primary">
+      <div class="logo" aria-label="GET DJ">
+        <div class="logo-mark">DJ</div>
+        <div>GET&nbsp;DJ</div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button id="btn-he" class="lang-btn active">עברית</button>
+        <button id="btn-en" class="lang-btn">English</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <h1 class="title" id="title">GET DJ – האירוע שלך. הסטייל שלך. הדיג׳יי שלך. תוך 24 שעות.</h1>
+      <p class="subtitle" id="subtitle">חוסכים לכם את החיפושים. 3 דיג׳ייז מותאמים עם וידאו ומחיר שקוף – עד מחר.</p>
+      <div class="cta-row">
+        <button class="btn" id="cta">מצא לי דיג׳יי עכשיו</button>
+        <button class="btn ghost" id="cta-ghost">דברו איתנו בוואטסאפ</button>
+      </div>
+    </header>
+
+    <section class="grid" aria-label="Lead">
+      <div class="card">
+        <h2 id="form-title" style="margin-top:0">ספרו לנו על האירוע שלכם</h2>
+        <form id="lead-form">
+          <div>
+            <label for="name">שם מלא</label>
+            <input id="name" name="name" type="text" required placeholder="למשל: דניאל כהן" />
+          </div>
+          <div>
+            <label for="phone">טלפון / וואטסאפ</label>
+            <input id="phone" name="phone" type="tel" required placeholder="05x-xxx-xxxx" />
+          </div>
+          <div>
+            <label for="event">סוג האירוע</label>
+            <select id="event" name="event" required></select>
+          </div>
+          <div>
+            <label for="date">תאריך האירוע</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+          <div>
+            <label for="loc">מיקום</label>
+            <input id="loc" name="location" type="text" required placeholder="תל אביב / ירושלים / חיפה..." />
+          </div>
+          <button class="btn" id="submit" type="submit">קבלו 3 הצעות מותאמות</button>
+          <div id="success" class="success">קיבלנו! נחזור אליך עם 3 דיג׳ייז מותאמים עד 24 שעות ✅</div>
+          <div id="error" class="error">משהו השתבש. נסו שוב או שלחו לנו וואטסאפ.</div>
+          <p class="hint" id="hint">אין התחייבות. חוזרים אליכם עד 24 שעות. אפשר תמיד לענות בהודעת וואטסאפ.</p>
+        </form>
+      </div>
+      <div class="ksp">
+        <div class="ksp-item"><div class="ksp-ico">⏱️</div><div id="k1">3 הצעות מותאמות אישית תוך 24 שעות</div></div>
+        <div class="ksp-item"><div class="ksp-ico">💸</div><div id="k2">מחיר שקוף מראש – בלי אותיות קטנות</div></div>
+        <div class="ksp-item"><div class="ksp-ico">📲</div><div id="k3">שירות אישי ותמיכה בוואטסאפ</div></div>
+        <div class="ksp-item"><div class="ksp-ico">🌍</div><div id="k4">דיג׳ייז מקומיים ובינלאומיים לכל סגנון</div></div>
+        <h3 class="mute" id="howTitle" style="margin-top:12px">איך זה עובד</h3>
+        <div class="how">
+          <div class="step"><strong>1.</strong> <span id="s1">משאירים פרטי אירוע קצר</span></div>
+          <div class="step"><strong>2.</strong> <span id="s2">מקבלים 3 דיג׳ייז עם וידאו ומחיר שקוף</span></div>
+          <div class="step"><strong>3.</strong> <span id="s3">בוחרים וסוגרים אונליין – שומרים תאריך</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>GET DJ © 2025</div>
+      <div class="mute">Privacy • Terms</div>
+    </footer>
+  </div>
+</body>
+</html>
